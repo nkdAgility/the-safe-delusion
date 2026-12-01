@@ -1,15 +1,15 @@
 delivery:
-  canary:
-    environment: '{pr}'
-    url: https://purple-tree-00e22e403-{pr}.westeurope.5.azurestaticapps.net/
   production:
     environment: ""
     url: https://safedelusion.com/
+  canary:
+    environment: '{pr}'
+    url: https://purple-tree-00e22e403-{pr}.westeurope.5.azurestaticapps.net/
   preview:
     environment: preview
     url: https://purple-tree-00e22e403-preview.westeurope.5.azurestaticapps.net/
 platform:
+  version: v2.2.2
   ring: production
-  version: v2.2.1
 site:
   source: site
