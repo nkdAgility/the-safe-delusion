@@ -25,12 +25,12 @@ The full build runs Prepare, Build and Validate. Reports are written under `.pro
 On a review branch:
 
 ```powershell
-./build.ps1 Update -PlatformRelease v2.2.2 -Ring production
+./build.ps1 Update -PlatformRelease v2.2.3 -Ring production
 ./build.ps1 -Target preview
 git diff
 ```
 
-This site selects OpenGuidePlatform `v2.2.2` with platform ring `production` in `.OpenGuidePlatform/settings.yaml`. Review coordinated updates on a task branch before committing. The workflows and `.agents/site-instructions.md` remain site-owned. Preserve their delivery and editorial rules; do not edit the generated installation record to hide conflicts. The generated-text LF attributes preserve recorded managed-file bytes on Windows.
+This site selects OpenGuidePlatform `v2.2.3` with platform ring `production` in `.OpenGuidePlatform/settings.yaml`. Review coordinated updates on a task branch before committing. The workflows and `.agents/site-instructions.md` remain site-owned. Preserve their delivery and editorial rules; do not edit the generated installation record to hide conflicts. The generated-text LF attributes preserve recorded managed-file bytes on Windows.
 
 ## Delivery
 
@@ -54,4 +54,4 @@ Guide credits are in `site/content/safe-decision-makers/data/contributors.yml`. 
 
 The adoption baseline captures the resolved credit selection and supplied PDF SHA-256. Validate both targets with `./build.ps1 -Target preview` and `./build.ps1 -Target production`; evidence is under `.processing/attribution-preview` and `.processing/attribution-production`. This package adoption does not approve production promotion or configure independent agent controls.
 
-Use the matching [shared setup guide](https://github.com/nkdAgility/OpenGuidePlatform/blob/v2.2.2/system/OpenGuidePlatform.Agents.Integration/contributor-guide/setup.md) for supported contributor setup.
+Use the matching [shared setup guide](https://github.com/nkdAgility/OpenGuidePlatform/blob/v2.2.3/system/OpenGuidePlatform.Agents.Integration/contributor-guide/setup.md) for supported contributor setup.
